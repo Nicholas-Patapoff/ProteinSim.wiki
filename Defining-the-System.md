@@ -11,7 +11,7 @@ The protien simulator simulates the following forces:
 * torque forces (that come about from the Dihederal forces)
 * Van der Waals forces
 
-It does NOT do statics, although that implementation is easy enought, simply because there was the intent hash the atoms into arrays based on 3d location and use that as a way to reduce the complexity from O(n^2) to O(nlog(n)). That has not been implemented as the unit cell needs to be implemented before that. Van der Waals forces are currently O(n^2) with the intent of also being implemented in the same way. 
+It does NOT do statics, although that implementation is easy enought, simply because there was the intent hash the atoms as [spacial partitions](https://en.wikipedia.org/wiki/Space_partitioning) and use that as a way to reduce the complexity from O(n^2) to O(nlog(n)). That has not been implemented as the unit cell needs to be implemented before that. Van der Waals forces are currently O(n^2) with the intent of also being implemented in the same way. 
 
 
 
