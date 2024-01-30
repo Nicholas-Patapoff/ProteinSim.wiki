@@ -1,6 +1,6 @@
 **Wiki**
 
-* [General](https://github.com/Nicholas-Patapoff/ProteinSim/wiki/Start-Here)
+* [General](https://github.com/Nicholas-Patapoff/ProteinSim/wiki)
 
 **Behind-The-Scenes**
 
